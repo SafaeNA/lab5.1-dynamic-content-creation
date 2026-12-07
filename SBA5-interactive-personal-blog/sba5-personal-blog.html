@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="sba5-personal-blog.css">
+    <script src="sba5-personal-blog.js" defer ></script>
+    <title>Document</title>
+</head>
+<body>
+     <header>
+        <h1>My Personal Blog</h1>
+        <p>A space for my thoughts, ideas, and memories.</p>
+    </header>
+
+    <main>
+
+        <!-- Create or edit a post -->
+        <section class="form-section">
+
+            <h2 id="formHeading">Create a New Post</h2>
+
+            <form id="postForm" novalidate>
+
+                <label for="postTitle">Post Title</label>
+
+                <input
+                    type="text"
+                    id="postTitle"
+                    placeholder="Enter your post title"
+                    required
+                >
+
+                <span id="titleError" class="error"></span>
+
+                <label for="postContent">Post Content</label>
+
+                <textarea
+                    id="postContent"
+                    placeholder="What's on your mind today?"
+                    rows="5"
+                    required
+                ></textarea>
+
+                <span id="contentError" class="error"></span>
+
+                <button type="submit" id="submitButton">
+                    Add Post
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Display all blog posts -->
+        <section class="posts-section">
+
+            <h2>My Posts</h2>
+
+            <div id="postsContainer"></div>
+
+        </section>
+
+    </main>
+    
+</body>
+</html>
